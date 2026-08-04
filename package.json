@@ -2,7 +2,7 @@
   "name": "mt3d-plugin-livecam",
   "version": "1.4.0",
   "description": "Live Camera plugin for Mini Tokyo 3D",
-  "main": "dist/mt3d-plugin-livecam.js",
+  "main": "dist/mt3d-plugin-livecam.cjs",
   "module": "dist/mt3d-plugin-livecam.esm.js",
   "dependencies": {
     "@fortawesome/fontawesome-free": "^6.7.2"
