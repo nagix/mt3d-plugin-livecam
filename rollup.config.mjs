@@ -33,7 +33,7 @@ export default [{
         }),
         postcss({
             plugins: [
-                inlinesvg()
+                inlinesvg({removeFill: true})
             ]
         }),
         commonjs(),
@@ -61,7 +61,7 @@ export default [{
         }),
         postcss({
             plugins: [
-                inlinesvg()
+                inlinesvg({removeFill: true})
             ],
             minimize: true
         }),
@@ -94,7 +94,7 @@ export default [{
         }),
         postcss({
             plugins: [
-                inlinesvg()
+                inlinesvg({removeFill: true})
             ]
         }),
         commonjs(),

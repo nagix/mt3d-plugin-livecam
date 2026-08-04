@@ -4,9 +4,6 @@
   "description": "Live Camera plugin for Mini Tokyo 3D",
   "main": "dist/mt3d-plugin-livecam.cjs",
   "module": "dist/mt3d-plugin-livecam.esm.js",
-  "dependencies": {
-    "@fortawesome/fontawesome-free": "^6.7.2"
-  },
   "devDependencies": {
     "@eslint/compat": "^2.1.0",
     "@rollup/plugin-commonjs": "^28.0.2",
@@ -23,7 +20,8 @@
     "postcss": "^8.4.49",
     "postcss-inline-svg": "^6.0.0",
     "rollup": "^4.29.2",
-    "rollup-plugin-postcss": "^4.0.2"
+    "rollup-plugin-postcss": "^4.0.2",
+    "@fortawesome/fontawesome-free": "^7.3.1"
   },
   "peerDependencies": {
     "mini-tokyo-3d": "^3.6.0"

@@ -10,7 +10,7 @@ const REFRESH_INTERVAL = 300000;
 
 function addColor(url, color) {
     const encodedColor = color.replace('#', '%23');
-    return url.replace('%3e', ` fill=\'${encodedColor}\' stroke=\'${encodedColor}\'%3e`);
+    return url.replace(/fill='.*?'/, `fill='${encodedColor}' stroke='${encodedColor}'`);
 }
 
 function createElement(tagName, attributes, container) {
