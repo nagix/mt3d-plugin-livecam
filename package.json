@@ -8,16 +8,17 @@
     "@fortawesome/fontawesome-free": "^6.7.2"
   },
   "devDependencies": {
+    "@eslint/compat": "^2.1.0",
     "@rollup/plugin-commonjs": "^28.0.2",
     "@rollup/plugin-image": "^3.0.3",
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^16.0.0",
     "@rollup/plugin-strip": "^3.0.4",
     "@rollup/plugin-terser": "^0.4.4",
-    "eslint": "^8.57.1",
-    "eslint-config-mourner": "^3.0.0",
-    "eslint-plugin-import": "^2.31.0",
-    "eslint-plugin-jsdoc": "^50.6.1",
+    "eslint": "^10.8.0",
+    "eslint-config-mourner": "^5.0.1",
+    "eslint-plugin-import-x": "^4.17.1",
+    "eslint-plugin-jsdoc": "^63.3.3",
     "mini-tokyo-3d": "^3.6.0",
     "postcss": "^8.4.49",
     "postcss-inline-svg": "^6.0.0",
@@ -29,7 +30,7 @@
   },
   "scripts": {
     "build": "rollup -c",
-    "lint": "eslint --cache --ignore-path .gitignore src"
+    "lint": "eslint --cache ."
   },
   "files": [
     "build/",
