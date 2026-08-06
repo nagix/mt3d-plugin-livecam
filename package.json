@@ -2,10 +2,32 @@
   "name": "mt3d-plugin-livecam",
   "version": "1.4.0",
   "description": "Live Camera plugin for Mini Tokyo 3D",
+  "homepage": "https://minitokyo3d.com",
+  "bugs": {
+    "url": "https://github.com/nagix/mt3d-plugin-livecam/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nagix/mt3d-plugin-livecam.git"
+  },
+  "license": "MIT",
+  "author": "Akihiko Kusanagi",
   "main": "dist/mt3d-plugin-livecam.cjs",
+  "jsdelivr": "dist/mt3d-plugin-livecam.min.js",
+  "unpkg": "dist/mt3d-plugin-livecam.min.js",
   "module": "dist/mt3d-plugin-livecam.esm.js",
+  "files": [
+    "dist/mt3d-plugin-livecam.*",
+    "src/"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c rollup.config.dev.mjs -w",
+    "lint": "eslint --cache . && sort-package-json --check"
+  },
   "devDependencies": {
     "@eslint/compat": "^2.1.0",
+    "@fortawesome/fontawesome-free": "^7.3.1",
     "@rollup/plugin-commonjs": "^28.0.2",
     "@rollup/plugin-image": "^3.0.3",
     "@rollup/plugin-json": "^6.1.0",
@@ -21,30 +43,9 @@
     "postcss-inline-svg": "^6.0.0",
     "rollup": "^4.29.2",
     "rollup-plugin-postcss": "^4.0.2",
-    "@fortawesome/fontawesome-free": "^7.3.1"
+    "sort-package-json": "^4.0.0"
   },
   "peerDependencies": {
     "mini-tokyo-3d": "^3.6.0"
-  },
-  "scripts": {
-    "build": "rollup -c",
-    "dev": "rollup -c rollup.config.dev.mjs -w",
-    "lint": "eslint --cache ."
-  },
-  "files": [
-    "dist/mt3d-plugin-livecam.*",
-    "src/"
-  ],
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/nagix/mt3d-plugin-livecam.git"
-  },
-  "author": "Akihiko Kusanagi",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/nagix/mt3d-plugin-livecam/issues"
-  },
-  "homepage": "https://minitokyo3d.com",
-  "jsdelivr": "dist/mt3d-plugin-livecam.min.js",
-  "unpkg": "dist/mt3d-plugin-livecam.min.js"
+  }
 }
