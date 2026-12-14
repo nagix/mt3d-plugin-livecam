@@ -42,9 +42,10 @@ class LivecamPanel extends Panel {
 
 class LivecamPlugin {
 
-    constructor() {
+    constructor(options) {
         const me = this;
 
+        me.options = Object.assign({url: LIVECAM_URL}, options);
         me.id = 'livecam';
         me.name = {
             de: 'Live-Kameras',
@@ -85,7 +86,7 @@ class LivecamPlugin {
             const now = performance.now();
 
             if (Math.floor(now / REFRESH_INTERVAL) !== Math.floor(me._lastCameraRefresh / REFRESH_INTERVAL)) {
-                fetch(LIVECAM_URL)
+                fetch(me.options.url)
                     .then(response => response.json())
                     .then(data => me._updateCameras(data));
                 me._lastCameraRefresh = now;
@@ -221,6 +222,6 @@ class LivecamPlugin {
 
 }
 
-export default function() {
-    return new LivecamPlugin();
+export default function(options) {
+    return new LivecamPlugin(options);
 }
