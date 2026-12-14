@@ -34,7 +34,7 @@ The plugin accepts the following options.
 
 | Name | Type | Default | Description
 | :-- | :-- | :-- | :--
-| **`options.url`** | `string` | `'https://mini-tokyo.appspot.com/livecam'` | The URL of the live camera data source. Override this to use your own endpoint instead of the default hosted data.
+| **`options.url`** | `string` | `'https://api.minitokyo3d.com/livecam'` | The URL of the live camera data source. Override this to use your own endpoint instead of the default hosted data.
 
 ## How to Build
 

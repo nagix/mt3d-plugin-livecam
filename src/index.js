@@ -3,7 +3,7 @@ import livecamSVG from '@fortawesome/fontawesome-free/svgs/solid/video.svg';
 import './livecam.css';
 
 // Live camera URL
-const LIVECAM_URL = 'https://mini-tokyo.appspot.com/livecam';
+const LIVECAM_URL = 'https://api.minitokyo3d.com/livecam';
 
 // Refresh interval (5 minutes)
 const REFRESH_INTERVAL = 300000;
